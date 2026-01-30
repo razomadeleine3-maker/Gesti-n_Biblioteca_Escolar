@@ -1,0 +1,50 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "name": "Untitled0.ipynb",
+      "provenance": [],
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/razomadeleine3-maker/Gesti-n_Biblioteca_Escolar/blob/main/Aplicaci%C3%B3n%20m%C3%B3vil%20para%20el%20seguimiento%20de%20s%C3%ADntomas%20del%20Alzheimer%20y%20apoyo%20en%20la%20adherencia%20terap%C3%A9utica\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "# **UNIVERSIDAD NACIONAL DE CHIMBORAZO**\n",
+        "![LOGO UNACH.png](data:image/png;base64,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)"
+      ],
+      "metadata": {
+        "id": "-H0JCLzZhp9E"
+      }
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "**Por: Madeleine Razo**\n",
+        "\n",
+        "**Primer Semestre \"C\" **\n",
+        "\n",
+        "**Fundamentos de Metodología de la investigación**"
+      ],
+      "metadata": {
+        "id": "kA0yCQ_nieri"
+      }
+    }
+  ]
+}
